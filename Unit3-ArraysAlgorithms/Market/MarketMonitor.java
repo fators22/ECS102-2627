@@ -15,7 +15,8 @@ public double getAveragePrice(){
 }
 
  public void processTick(double price)
-    {
+    { totalTicks++;
+
        
        
     }
