@@ -16,13 +16,7 @@ public double getAveragePrice(){
 
  public void processTick(double price)
     {
-        if(totalTicks==0){
-            tickChange=0;
-        }else{
-            tickChange=price-currentPrice;
-        }
-        currentPrice=price;
-        totalTicks++;
+       
        
     }
 
